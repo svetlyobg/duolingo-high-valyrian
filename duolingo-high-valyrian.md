@@ -70,8 +70,6 @@ en= The men are knights. hv= Vali azantyssy issi.
 
 en= The men are happy. hv= Vali kirini issi.
 
-en= The men are knights. hv= Vali azantyssy issi.
-
 en= You all are happy knights. hv= Kirini azantyssy iksāt.
 
 en= They are sleeping hv= Ēdrusi.
